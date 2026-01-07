@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Conecta Digital | Consultoría y Servicios Profesionales</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap 5.3 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #1f3c88;
+      --secondary: #4a6fdc;
+      --accent: #f4f6fb;
+    }
+
+    body {
+      scroll-padding-top: 80px;
+    }
+
+    .navbar {
+      background-color: var(--primary);
+    }
+
+    .navbar-brand,
+    .nav-link {
+      color: #fff !important;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: white;
+      padding: 100px 0;
+    }
+
+    .section {
+      padding: 80px 0;
+    }
+
+    .service-card {
+      border: none;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+      height: 100%;
+    }
+
+    .service-icon {
+      font-size: 2.5rem;
+      color: var(--secondary);
+    }
+
+    footer {
+      background-color: var(--primary);
+      color: white;
+      padding: 30px 0;
+    }
+
+    .btn-whatsapp {
+      background-color: #25D366;
+      color: white;
+    }
+
+    .btn-whatsapp:hover {
+      background-color: #1ebe5d;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#inicio">Conecta Digital</a>
+    <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+        <li class="nav-item"><a class="nav-link" href="#servicios">Mis servicios</a></li>
+        <li class="nav-item"><a class="nav-link" href="#testimonios">Testimonios</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Inicio -->
+<section id="inicio" class="hero text-center">
+  <div class="container">
+    <h1 class="fw-bold mb-4">Soluciones profesionales para hacer crecer tu negocio</h1>
+    <p class="lead mb-4">
+      En Conecta Digital combinamos estrategia, conocimiento y tecnología para ayudarte a tomar mejores decisiones y potenciar tus proyectos.
+    </p>
+    <a href="https://wa.me/56971375871" class="btn btn-whatsapp btn-lg me-2">
+      <i class="bi bi-whatsapp"></i> Escríbenos por WhatsApp
+    </a>
+    <a href="#contacto" class="btn btn-light btn-lg">
+      Contáctanos
+    </a>
+  </div>
+</section>
+
+<!-- Sobre mí -->
+<section id="sobre-mi" class="section bg-light">
+  <div class="container">
+    <div class="row justify-content-center text-center">
+      <div class="col-lg-8">
+        <h2 class="fw-bold mb-4">Sobre Conecta Digital</h2>
+        <p>
+          Somos una pequeña empresa orientada a la prestación de servicios profesionales intangibles,
+          con foco en la consultoría, la asesoría especializada y el desarrollo de soluciones digitales.
+        </p>
+        <p>
+          Nuestro enfoque es cercano, claro y estratégico: entendemos tu contexto, analizamos tus necesidades
+          y te acompañamos con soluciones prácticas y confiables.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Servicios -->
+<section id="servicios" class="section">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Nuestros servicios</h2>
+      <p class="text-muted">Soluciones adaptadas a distintos desafíos profesionales y empresariales</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3">
+        <div class="card service-card p-4 text-center">
+          <div class="service-icon mb-3">
+            <i class="bi bi-chat-dots"></i>
+          </div>
+          <h5 class="fw-bold">Consultoría Online</h5>
+          <p>
+            Acompañamiento estratégico para toma de decisiones, análisis de proyectos y optimización de procesos.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div class="card service-card p-4 text-center">
+          <div class="service-icon mb-3">
+            <i class="bi bi-briefcase"></i>
+          </div>
+          <h5 class="fw-bold">Asesoría Legal y Financiera</h5>
+          <p>
+            Orientación profesional para cumplir normativas, ordenar finanzas y reducir riesgos.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div class="card service-card p-4 text-center">
+          <div class="service-icon mb-3">
+            <i class="bi bi-calendar-event"></i>
+          </div>
+          <h5 class="fw-bold">Organización de Eventos</h5>
+          <p>
+            Planificación, coordinación y apoyo integral para eventos corporativos y profesionales.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div class="card service-card p-4 text-center">
+          <div class="service-icon mb-3">
+            <i class="bi bi-code-slash"></i>
+          </div>
+          <h5 class="fw-bold">Diseño y Software</h5>
+          <p>
+            Desarrollo de soluciones digitales, automatizaciones y soporte tecnológico a medida.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonios -->
+<section id="testimonios" class="section bg-light">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Testimonios</h2>
+      <p class="text-muted">La experiencia de quienes ya confiaron en nosotros</p>
+    </div>
+
+    <div class="row justify-content-center">
+      <div class="col-lg-8 text-center">
+        <p class="fst-italic">
+          “El acompañamiento fue claro, profesional y muy cercano. Nos ayudaron a ordenar ideas y avanzar con seguridad.”
+        </p>
+        <p class="fw-bold mb-0">Cliente satisfecho</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contacto -->
+<section id="contacto" class="section">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Contacto</h2>
+      <p class="text-muted">Cuéntanos tu necesidad y te responderemos a la brevedad</p>
+    </div>
+
+    <div class="row justify-content-center">
+      <div class="col-lg-6">
+        <form method="POST" action="https://formsubmit.co/info.gesmconsult@gmail.com">
+          <input type="hidden" name="_subject" value="Nuevo contacto desde Conecta Digital">
+          <input type="hidden" name="_autoresponse" value="Gracias por contactarnos. Hemos recibido tu mensaje y te responderemos pronto.">
+          <input type="hidden" name="_replyto">
+
+          <div class="mb-3">
+            <label class="form-label">Nombre</label>
+            <input type="text" name="name" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" name="email" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Mensaje</label>
+            <textarea name="message" rows="4" class="form-control" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary w-100">Enviar mensaje</button>
+        </form>
+
+        <div class="text-center mt-4">
+          <p class="mb-1"><strong>WhatsApp:</strong> +56 9 7137 5871</p>
+          <p class="mb-0"><strong>Email:</strong> info.gesmconsult@gmail.com</p>
+          <p>Santiago de Chile</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center">
+  <div class="container">
+    <p class="mb-0">© 2026 Conecta Digital · Todos los derechos reservados</p>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Cierre automático menú mobile -->
+<script>
+  document.querySelectorAll('.navbar-nav .nav-link').forEach(link => {
+    link.addEventListener('click', () => {
+      const menu = document.getElementById('menu');
+      if (menu.classList.contains('show')) {
+        new bootstrap.Collapse(menu).toggle();
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
